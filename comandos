@@ -1,0 +1,18 @@
+Resumen de comandos útiles:
+Para conectarse via SSH:
+
+
+ssh -i ~/.ssh/docker_key josemsotov_robot@localhost -p 2222
+Para ver si el contenedor está corriendo:
+
+
+docker ps | grep ros2_container_ssh
+Para acceder via docker exec:
+
+
+docker exec -it ros2_container_ssh bash
+Para iniciar el contenedor si está parado:
+
+
+docker start ros2_container_ssh
+La opción SSH es la mejor porque te permite tener múltiples terminales independientes y usar herramientas como VS Code Remote-SSH.
